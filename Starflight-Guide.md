@@ -145,114 +145,172 @@ _Find the Dodecahedron and recover the Shimmering Ball from the Gartuzoids._
 
 ### ![Starflight_SQ3_v3](https://github.com/Cykette/starflight/assets/97459553/eb728003-b26b-4f49-9be8-b9047cdc0236)<br> Cradle of Humanity
 
+_Find the Ring Device and Hypercube artifacts._
+
 ***
 
 ### ![Starflight_SQ4_v2](https://github.com/Cykette/starflight/assets/97459553/bf29aa30-2f61-4cc8-a82e-2a7f594937e6)<br> Chasing Ghosts
+
+_Follow the trail of Harrison to get the Rod Device and Ellipsoid artifacts._
 
 ***
 
 ### ![Starflight_SQ5_v1](https://github.com/Cykette/starflight/assets/97459553/6bfcba52-97c6-40ef-8171-e2ca1f5d0458)<br> Galactic Explorer's Essentials
 
+_Fly into Uhlek Space and recover the stolen Red Cylinder and Tesseract artifacts._
+
 ***
 
 ### ![Starflight_SQ6_v2](https://github.com/Cykette/starflight/assets/97459553/476ddd36-6dfa-41f9-90a0-9cd2c739d287)<br> Panic Button
+
+_Discover the artifact in the City of the Ancients._
 
 ***
 
 ### ![Starflight_SQ7_v2](https://github.com/Cykette/starflight/assets/97459553/0d58b4a4-bf02-477a-8a72-6f6810d6f415)<br> Into the Maw of the Beast
 
+_Steal the Crystal Cone from the Uhlek._
+
 ***
 
 ### ![Starflight_P3](https://github.com/Cykette/starflight/assets/97459553/4ec22c45-1359-4ca9-83a3-085c73c6a211)<br> Hero of Arth
+
+_Stop the solar flares before Arth is destroyed._
 
 ***
 
 ### ![Starflight_AR3_v2](https://github.com/Cykette/starflight/assets/97459553/4d170b9d-87ce-475f-9f89-50f77b8f2d7a)<br> Vanguard of the Old Empire
 
+_Get the loyalty of the Mechans._
+
 ***
 
 ### ![SF_F1](https://github.com/Cykette/starflight/assets/97459553/310a6162-d68d-442f-b65b-acbd58ca1dec)<br> Slightly Disgusting Alien Friend
+
+_Befriend the Veloxi._
 
 ***
 
 ### ![Starflight_AR6_v2](https://github.com/Cykette/starflight/assets/97459553/316c090f-a9a4-4932-be18-839862628d39)<br> Aggressive Negotiations
 
+_Subjugate a Spemin group without using the artifact to do so._
+
 ***
 
 ### ![Starflight_AR8](https://github.com/Cykette/starflight/assets/97459553/7e1c0a3a-4090-4bcc-b6fb-108ec1163d8e)<br> The Sacred Number
+
+_Get past a Veloxi Defense Probe by answering its questions._
 
 ***
 
 ### ![Starflight_AR5_v2](https://github.com/Cykette/starflight/assets/97459553/d1327d89-2120-4c33-b271-b70c1fab5ab9)<br> A Song About What Was
 
+_Encounter a Minstrel and listen to their poem._
+
 ***
 
 ### ![Starflight_AR7](https://github.com/Cykette/starflight/assets/97459553/f92808eb-3292-4445-9abe-5310359d525d)<br> A Nice Tip!
+
+_Find a NOMAD Probe and retrieve its data._
 
 ***
 
 ### ![Starflight_AR9](https://github.com/Cykette/starflight/assets/97459553/e23b3e78-a55f-4c44-8108-9e6898dc4c49)<br> Where's My Translator?
 
+_Receive the Mysterion's message._
+
 ***
 
 ### ![Starflight_TV](https://github.com/Cykette/starflight/assets/97459553/33efe690-7589-4cd7-82eb-84e21ab0ad89)<br> All-Terrain Commander
+
+_Fully upgrade your TV._
 
 ***
 
 ### ![Starflight_Ship](https://github.com/Cykette/starflight/assets/97459553/bba2e021-73a6-46ba-a54b-5770ee1c1da3)<br> Master Engineer
 
+_Fully upgrade your Starship._
+
 ***
 
 ### ![Starflight_1](https://github.com/Cykette/starflight/assets/97459553/d417e8f7-501a-4c74-bd21-7bc0de27de8c)<br> Dedicated Surveyor
+
+_Log at least 12 viable planets for colonization._
 
 ***
 
 ### ![Test_v2](https://github.com/Cykette/starflight/assets/97459553/9279254b-a75e-448d-8e15-23dba9c977bb)<br> Interstel's Finest
 
+_Have a 5 member crew where each of them has at least one level 250 skill._
+
 ***
 
 ### ![Starflight_XZ](https://github.com/Cykette/starflight/assets/97459553/9708d133-c0ff-43cb-8476-a59181107681)<br> Traveling Xeno-Zoo
+
+_Have a 5 member crew where each of them has at least one level 250 skill._
 
 ***
 
 ### ![Starflight_Mine](https://github.com/Cykette/starflight/assets/97459553/7b10673f-0385-44d9-b967-5bfe24112117)<br> Seasoned Prospector
 
+_In one session, have at least 400 units of valuable mined minerals at once. These are silver, gold, platinum, plutonium and rodnium._
+
 ***
 
 ### ![Starflight_CL1](https://github.com/Cykette/starflight/assets/97459553/a3e5a04a-ec28-4528-9c31-1998f87943c6)<br> Heir to The Institute
+
+_Find all Artifacts except for the Flat Device and Whining Orb. They don't need to be in your possession all at once._
 
 ***
 
 ### ![Starflight_C1_c](https://github.com/Cykette/starflight/assets/97459553/ba37f206-ab11-4fee-b2a5-7b7e2e56bac3)<br> Daring Pacifist
 
+_While keeping the Dodecahedron in your cargo hold, collect the Crystal Cone and clear the game without interfering with the Uhlek Brain World._
+
 ***
 
 ### ![Starflight_C3](https://github.com/Cykette/starflight/assets/97459553/190d3ee3-3832-4fc9-9689-f07a10c7cabb)<br> Speed Star
+
+_Win the game within two in-game days._
 
 ***
 
 ### ![Starflight_Exp](https://github.com/Cykette/starflight/assets/97459553/915452f2-5e21-4393-a38d-c30b03dd74b4)<br> You Can Explore EVERY Planet
 
+_Land on a gas giant._
+
 ***
 
 ### ![Starflight_PD1](https://github.com/Cykette/starflight/assets/97459553/d6ed67fd-fb17-4e43-8802-dfbbc1636631)<br> Oh, The Humanity
+
+_Destroy Earth._
 
 ***
 
 ### ![Starflight_Elan](https://github.com/Cykette/starflight/assets/97459553/d9374fea-54c0-4e20-84c2-6f5164c69adb)<br> The Nuclear Option
 
+_'Settle' the conflict between the Elowan and the Thrynn by destroying either Elan or Thoss._
+
 ***
 
 ### ![Starflight_Spewia](https://github.com/Cykette/starflight/assets/97459553/308c691e-c803-49a5-9a86-5cf2c4512003)<br> Is This a Time Paradox?
+
+_Destroy Spewia, the Spemin homeworld._
 
 ***
 
 ### ![Starflight_UBW](https://github.com/Cykette/starflight/assets/97459553/83c94dd9-9522-4f8b-a47b-c2ce9694547e)<br> Bugging the Hive Mind
 
+_'Destroy' the Uhlek Brain World by logging it for colonization after analyzing it._
+
 ***
 
 ### ![Starflight_C2_v2](https://github.com/Cykette/starflight/assets/97459553/d0ab5056-e305-4af2-b44a-608848f77cf3)<br> Dogfighter
 
+_Destroy an Uhlek or Gartuzoid Battlegroup of at least 3 ships._
+
 ***
 
 ### ![Starflight_SQ8](https://github.com/Cykette/starflight/assets/97459553/45c2308f-29a0-4842-9def-bd9f22b50a90) The Truth, at Last
+
+_Discover the real identity of the Ancients._
