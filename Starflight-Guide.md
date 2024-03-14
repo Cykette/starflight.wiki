@@ -1,34 +1,92 @@
+![starflight title2](https://github.com/Cykette/starflight/assets/97459553/c087fbab-6167-450a-95a9-4d87f8a2c68c)
+
 ***
 
 # Overview
 
-* Achievement set difficulty: 5/10
-* Estimated time to complete: ~6 hours
+* Achievement set difficulty: 4/10
+* Estimated time to complete: ~4 hours
 * Number of play throughs necessary: 2
-* Missable achievements: None
+* Missable achievements: 5
 
 ***
 
 # Introduction
 
-Virtual Hydlide was panned by players and critics alike for its sub-par graphics system that sometimes went below five frames per second, poor enemy artificial intelligence and physics, and uninspired story. The game was, however, praised for the concept of generating a unique playing world for each 
-new quest. It boasts over 40 billion different seed combinations so that each play through is unique. It is a remake of the original, the first game in the series, but incorporates full 2.5D graphics.
-
-***
-
-# Game Guide
-
-Most general information for the game that can be found online is often incomplete and/or inaccurate. A speedrunner of Virtual Hydlide, Mechalink, has put together a more comprehensive and accurate guide over time. If you are unsure about some of the game's mechanics, what items do, etc., check out his 
-guide.
-
-### [Virtual Hydlide Information Guide](https://docs.google.com/document/d/1oGy78nvTUnASmYIBs0UDbFk8AOQW6YOnm12f0UBxeGQ/edit)
-
-> **Note: I don't maintain the general information guide nor have any claim to it. If you have any questions regarding any of the information within, please direct them towards the guide's creator. He can be reached via the [RA website](https://retroachievements.org/user/mechalink).**
+Originally released for MS-DOS on August 15, 1986, Starflight would receive a revamped port to the Sega Genesis on May 15, 1991. The Genesis port brought with it new graphics, modifications to the ship, and upgrades for the Terrain Vehicle, including equipment to allow for travel/mining over water. The enhancements did come at a cost, though: some of the game's content had to be cut down due to hardware limitations. In 2011, Mass Effect director Casey Hudson tweeted that "Starflight was a key inspiration for the Mass Effect series."
 
 ***
 
 # Achievements
 
-The set will require at least two play throughs for the average player. A Hard difficulty play through takes about 3-4 hours, depending on map and item luck, and the speedrun takes less than an hour. The majority of the set can be completed on Easy, with only a handful requiring that they be obtained on Hard. They're listed in the same order as the Retro Achievements website for consistency.
+The vast majority of the set can be done in a single playthrough but there's a single achievement that requires a second run. The game is actually very short, however, with a full run taking less than five minutes. There are five missable achievements and they will be listed at the top of this guide. The rest will be listed in the same order as the Retro Achievements website.
 
 ***
+
+### ![SF_F2](https://github.com/Cykette/starflight/assets/97459553/0262a183-9591-48b0-8304-7a9238752d1f)<br> Seekers of Knowledge [m]
+
+_Befriend an Elowan group._
+
+* From the starting galaxy (125, 100), the Elowan can be most easily encountered by taking the flux at coordinates "126, 87".
+* When hailing them, use a friendly posture. If they ask "have you eaten headfruit?", reply no.
+* If you have a Thrynn on your crew, have traded with the Thrynn recently, or have been friendly with the Thrynn recently, they will not be friendly towards you.
+> **Important:** If you destroy their home planet Elan for the achievement **"The Nuclear Option"**, they will always be hostile towards you, so make sure you do this achievement beforehand.
+
+***
+
+### ![Starflight_BB](https://github.com/Cykette/starflight/assets/97459553/6a556074-cf10-434e-b70c-520417d8bbe8)<br> Rebuilding the Old Empire [m]
+
+_Befriend a Thrynn fleet._
+
+* From the starting galaxy (125, 100), the Thrynn can be most easily encountered by taking the flux at coordinates ".....".
+* When hailing them, use a friendly posture. If you purchase the Black Box for the achievement "Those Bastards Lied to Me"...
+* If you have an Elowan on your crew, or have been friendly with the Thrynn recently, they will not be friendly towards you.
+> **Important:** If you destroy their home planet Thoss for the achievement **"The Nuclear Option"**, they will always be hostile towards you, so make sure you do this achievement beforehand.
+
+***
+
+### ![Starflight_C4](https://github.com/Cykette/starflight/assets/97459553/d6d619f8-7b21-4a9b-9d9b-a652b8e79b79)<br> Float Like a Butterfly, Sting Like a Bee [m]
+
+_Destroy an 8 ship Uhlek battlegroup without enabling your shields._
+
+* You can consistently encounter this battlegroup by using the flux at coordinates "....."
+* The easiest way to win the fight is to have the following setup:
+     * Engines: Class 4 or 5
+     * Armor: Class 5
+     * Shields: None
+     * Weapons: Buzz Bombs
+     * 100 or more Endurium+
+* After taking the flux, face your ship to the east and wait. Once you get the message that you're being encountered, hold the accelerate button (Up) and start spamming buzz bombs.
+* You can shoot three bombs at a time and they will trail behind you. As long as you fly in a straight line, their shots will usually miss you by a good bit.
+* Once you're just out of reach of their projectiles, stop holding accelerate. Tap accelerate a couple of times, wait, tap, wait, etc. If you get too far away from the battlegroup, the encounter will end before you're able to destroy all 8. It's a battle of attrition, which is why you need a lot of Endurium+. Endurium+ is used as ammunition, as well as fuel, and if you run out, you're dead.
+> **Important:** If you do the achievement **"Bugging the Hive Mind"**, the Uhlek will no longer appear in the game, so make sure you do this achievement beforehand.
+
+***
+
+### ![Starflight_XE](https://github.com/Cykette/starflight/assets/97459553/1fa8c679-bff1-400a-a1da-6f68ec1ab66e)<br> Envoy of Arth [m]
+
+_Encounter all alien civilizations in one session._
+
+* The seven civilizations are:
+     * Ulhek
+     * Elowan
+     * Thrynn
+     * Mechhan
+     * Spemin
+     * Velox
+     * Gazurtoid
+* Which civilizations you've met is not stored in the game's save file, so all seven must be encountered without powering down the emulator. If you close the game, the achievement can no longer keep track of which civilizations you have and have not encountered.
+* You should come upon them all naturally at some point if doing all of the achievements. If not, below is a star-map showing where each race can be located.
+> **Important:** If you do the achievement **"Bugging the Hive Mind"**, the Uhlek will no longer appear in the game, so make sure you encounter them at least once beforehand.
+
+***
+
+### ![Starflight_BB_v2](https://github.com/Cykette/starflight/assets/97459553/25e05731-9445-4267-9a6a-26f7e3eb2e0f)<br> Those Bastards Lied to Me [m]
+
+_Purchase the Black Box from the Thrynn._
+
+* If you are friendly with the Thrynn, they will sell you the Black Box in exchange for Endurium+.
+* The Black Box does nothing but is necessary for the achievement **"Heir to The Institute"**.
+* If you have an Elowan on your crew, or have been friendly with the Thrynn recently, they will not be friendly towards you.
+> **Important:** If you destroy their home planet Thoss for the achievement **"The Nuclear Option"**, they will always be hostile towards you, so make sure you do this achievement beforehand.
+
