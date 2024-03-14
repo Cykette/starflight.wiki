@@ -40,7 +40,7 @@ _Befriend a Thrynn fleet._
 
 * From the starting galaxy (125, 100), the Thrynn can be most easily encountered by taking the flux at coordinates "130, 108" and then "178, 52".
 * When hailing them, use a friendly posture. If you have an artifact on you, they will want to buy it. This will trigger the achievement and selling isn't necessary. You can buy the Black Box from them if you have 30 Endurium+ to spare.
-* If you have an Elowan on your crew, or have been friendly with the Thrynn recently, they will not be friendly towards you.
+* If you have an Elowan on your crew, or have been friendly with the Elowan recently, they will not be friendly towards you.
 > **Important:** If you destroy their home planet Thoss for the achievement **"The Nuclear Option"**, they will always be hostile towards you, so make sure you do this achievement beforehand.
 
 ***
@@ -88,7 +88,7 @@ _Purchase the Black Box from the Thrynn._
 
 * If you are friendly with the Thrynn, they will sell you the Black Box in exchange for 30 Endurium+.
 * The Black Box does nothing but is necessary for the achievement **"Heir to The Institute"**.
-* If you have an Elowan on your crew, or have been friendly with the Thrynn recently, they will not be friendly towards you.
+* If you have an Elowan on your crew, or have been friendly with the Elowan recently, they will not be friendly towards you.
 > **Important:** If you destroy their home planet Thoss for the achievement **"The Nuclear Option"**, they will always be hostile towards you, so make sure you do this achievement beforehand.
 
 ***
