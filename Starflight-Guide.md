@@ -132,8 +132,8 @@ _Steal the Crystal Orb from the Veloxi._
 
 * Coordinates are:
      * 132, 165 - 46N x 14E, first planet
-* The orb negates the Crystal Planet's defense systems and is  one of two necessary items to finish the game.
-* You'll need answer the questions given by a Veloxi Probe, or destroy it, in order to land on the planet. Answer yes to any number that is divisible by 6.
+* The orb negates the Crystal Planet's defense systems and is one of two necessary items to finish the game.
+* You'll need answer the questions given by a Veloxi Probe, or destroy it, in order to land on the planet.
 
 ***
 
@@ -141,11 +141,34 @@ _Steal the Crystal Orb from the Veloxi._
 
 _Find the Dodecahedron and recover the Shimmering Ball from the Gartuzoids._
 
+* The artifacts can be collected in either order.
+
+|||||
+| :---: | :---: | :---: | :---: |
+|**Artifact**|**Starmap**|**Planet**|**Planet Map**
+|Dodecahedron|118, 146|4th|16S x 20W|
+|Shimmering Orb|68, 66|1st|12N x 32E|
+
+> Important: Do not save after getting the Dodecahedron if you have not done **"Daring Pacifist"** yet.
+
 ***
 
 ### ![Starflight_SQ3_v3](https://github.com/Cykette/starflight/assets/97459553/eb728003-b26b-4f49-9be8-b9047cdc0236)<br> Cradle of Humanity
 
 _Find the Ring Device and Hypercube artifacts._
+
+* The artifacts can be collected in either order.
+
+|||||
+| :---: | :---: | :---: | :---: |
+|**Artifact**|**Starmap**|**Planet**|**Planet Map**
+|Hypercube|215, 86|3rd|12N x 104W|
+|Ring Device|215, 86|4th|90N x 0|
+
+* The 2nd and 3rd planets can be logged as viable planets for **"Dedicated Surveyor"**
+* The 3rd planet can be blown up after being logged for **"Oh, The Humanity"**
+
+> Important: Make sure to grab the Hypercube **before** blowing up the 3rd planet. Otherwise, you will blow up the Hypercube along with it, locking this achievement.
 
 ***
 
@@ -153,11 +176,28 @@ _Find the Ring Device and Hypercube artifacts._
 
 _Follow the trail of Harrison to get the Rod Device and Ellipsoid artifacts._
 
+* The artifacts can be collected in either order
+* Following the clues isn't necessary in order to collect them
+
+|||||
+| :---: | :---: | :---: | :---: |
+|**Artifact**|**Starmap**|**Planet**|**Planet Map**
+|Rod Device|180, 124|2nd|59N x 22E|
+|Ellipsoid|81, 98|1st|44S x 137W|
+
 ***
 
 ### ![Starflight_SQ5_v1](https://github.com/Cykette/starflight/assets/97459553/6bfcba52-97c6-40ef-8171-e2ca1f5d0458)<br> Galactic Explorer's Essentials
 
 _Fly into Uhlek Space and recover the stolen Red Cylinder and Tesseract artifacts._
+
+* The artifacts can be collected in either order
+
+|||||
+| :---: | :---: | :---: | :---: |
+|**Artifact**|**Starmap**|**Planet**|**Planet Map**
+|Red Cylinder|112, 200|3rd|59N x 64W|
+|Tessaract|18, 50|5th|15N x 44W|
 
 ***
 
@@ -165,11 +205,23 @@ _Fly into Uhlek Space and recover the stolen Red Cylinder and Tesseract artifact
 
 _Discover the artifact in the City of the Ancients._
 
+|||||
+| :---: | :---: | :---: | :---: |
+|**Artifact**|**Starmap**|**Planet**|**Planet Map**
+|Crystal Pearl|56, 144|1st|29N x 13W|
+
 ***
 
 ### ![Starflight_SQ7_v2](https://github.com/Cykette/starflight/assets/97459553/0d58b4a4-bf02-477a-8a72-6f6810d6f415)<br> Into the Maw of the Beast
 
 _Steal the Crystal Cone from the Uhlek._
+
+|||||
+| :---: | :---: | :---: | :---: |
+|**Artifact**|**Starmap**|**Planet**|**Planet Map**
+|Crystal Cone|20, 198|1st|29S x 55W|
+
+> Important: Do not save after getting the Crystal Cone if you have not done **"Daring Pacifist"** yet.
 
 ***
 
@@ -177,11 +229,26 @@ _Steal the Crystal Cone from the Uhlek._
 
 _Stop the solar flares before Arth is destroyed._
 
+* Progression achievement for beating the game
+
 ***
 
 ### ![Starflight_AR3_v2](https://github.com/Cykette/starflight/assets/97459553/4d170b9d-87ce-475f-9f89-50f77b8f2d7a)<br> Vanguard of the Old Empire
 
 _Get the loyalty of the Mechans._
+
+* Hail with a friendly posture
+* The Mechans will ask you various questions which you need to answer correctly. Not all questions listed may be asked.
+
+|||
+| :---: | :---: |
+|Are you Group 9?|Yes|
+|Do you serve Layton?|No|
+|Are you ready for Heaven?|Yes|
+|Shall we wait for Noah?|No|
+|Should we maintain code blue?|No|
+|Should we go to code red?|Yes|
+|Are you an enemy of Noah?|No|
 
 ***
 
@@ -189,11 +256,16 @@ _Get the loyalty of the Mechans._
 
 _Befriend the Veloxi._
 
+* Hail with an obsequious posture to start.
+* If you have the Ellipsoid in your cargo, they will ask for it. After giving it to them, the achievement will trigger.
+
 ***
 
 ### ![Starflight_AR6_v2](https://github.com/Cykette/starflight/assets/97459553/316c090f-a9a4-4932-be18-839862628d39)<br> Aggressive Negotiations
 
 _Subjugate a Spemin group without using the artifact to do so._
+
+* Hail with a hostile posture and continue to make hostile statements until they become obsequious.
 
 ***
 
@@ -201,11 +273,22 @@ _Subjugate a Spemin group without using the artifact to do so._
 
 _Get past a Veloxi Defense Probe by answering its questions._
 
+* Answer yes to any number that is divisible by six and no to any that are not.
+
+|||||||
+| :---: | :---: | :---: | :---: | :---: | :---: |
+|6|12|18|24|30|36|
+|42|48|54|60|66|72
+|78|84|90|96|
+
 ***
 
 ### ![Starflight_AR5_v2](https://github.com/Cykette/starflight/assets/97459553/d1327d89-2120-4c33-b271-b70c1fab5ab9)<br> A Song About What Was
 
 _Encounter a Minstrel and listen to their poem._
+
+* They will be encountered randomly as you travel. Hail with a friendly posture. 
+* The achievement will trigger once it starts talking.
 
 ***
 
@@ -213,11 +296,17 @@ _Encounter a Minstrel and listen to their poem._
 
 _Find a NOMAD Probe and retrieve its data._
 
+* They will be encountered randomly as you travel. Hail with a friendly posture.
+* They will give coordinates for viable planets to log.
+
 ***
 
 ### ![Starflight_AR9](https://github.com/Cykette/starflight/assets/97459553/e23b3e78-a55f-4c44-8108-9e6898dc4c49)<br> Where's My Translator?
 
 _Receive the Mysterion's message._
+
+* They will be encountered randomly as you travel. Hail with a friendly posture.
+* The message they give is in binary and has no real purpose in the game.
 
 ***
 
@@ -225,17 +314,70 @@ _Receive the Mysterion's message._
 
 _Fully upgrade your TV._
 
+* Purchase all of the upgrades from Starport.
+* Pontoons should be purchased first. If your TV sinks in water, it's destroyed.
+* The value of selling the upgrades is equal to their cost.
+
+|||
+| :---: | :---: |
+|Upgrade|Cost|
+|Ice Runners|1,000|
+|Snow Treads|2,000|
+|Pontoons|3,000|
+|Extra Cargo|5,000|
+|Turbo Chargers|10,000|
+|Heavy Armor|20,000|
+|Wide Angle Stunner|50,000|
+|Radar|150,000|
+|Mineral Scanner 2|450,000|
+|Total|691,000|
+
 ***
 
 ### ![Starflight_Ship](https://github.com/Cykette/starflight/assets/97459553/bba2e021-73a6-46ba-a54b-5770ee1c1da3)<br> Master Engineer
 
 _Fully upgrade your Starship._
 
+* Purchase all Class 5 upgrades from Starport, including all weapons. Lower class upgrades are not necessary.
+
+|||
+| :---: | :---: |
+|**Upgrade**|**Cost**|
+|Engine|100,000|
+|Shield|125,000|
+|Armor|25,000|
+|Pulse Cannon|1,000|
+|Tri Canon|2,500|
+|Buzz Bombs|50,000|
+|Fusion Blaster|100,000|
+|Photon Torpedo|250,000|
+|Lance|8,000|
+|Twin Beam|100,000
+|Phaser|450,000|
+|**Total**|**1,211,500**|
+
 ***
 
 ### ![Starflight_1](https://github.com/Cykette/starflight/assets/97459553/d417e8f7-501a-4c74-bd21-7bc0de27de8c)<br> Dedicated Surveyor
 
 _Log at least 12 viable planets for colonization._
+
+* There are a lot of viable planets throughout the game. Here is a list of convenient planets that you have to visit, or ones nearby, if doing all achievements.
+
+||||
+| :---: | :---: | :---: |
+|**Coordinates**|**Planet**|**Achievement**|
+|145, 107|4th|Successor to Noah|
+|215, 86|3rd|Cradle of Humanity|
+|215, 86|2nd|N/A
+|55, 32|2nd|Bugging the Hive Mind|
+|175, 94|1st|N/A|
+|163, 119|3rd|N/A|
+|165,84|6th|What Needs to be Done|
+|81, 98|1st|Chasing Ghosts|
+|129, 33|2nd|The Nuclear Option (Thoss)
+|149, 133|4th|N/A|
+|118, 146|4th|The Scanning Device|
 
 ***
 
