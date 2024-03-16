@@ -164,7 +164,7 @@ _Find the Dodecahedron and recover the Shimmering Ball from the Gartuzoids._
 |Dodecahedron|118, 146|4th|16S x 20W|
 |Shimmering Orb|68, 66|1st|12N x 32E|
 
-> Important: Do not save after getting the Dodecahedron if you have not done [Daring Pacifist](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-daring-pacifist) yet.
+> **Important**: Do not save after getting the Dodecahedron if you have not done [Daring Pacifist](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-daring-pacifist) yet.
 
 ***
 
@@ -182,7 +182,7 @@ _Find the Ring Device and Hypercube artifacts._
 |Hypercube|215, 86|3rd|12N x 104W|
 |Ring Device|215, 86|4th|90N x 0|
 
-> Important: Make sure to grab the Hypercube **before** blowing up the 3rd planet. Otherwise, you will blow up the Hypercube along with it, locking this achievement.
+> **Important**: Make sure to grab the Hypercube **before** blowing up the 3rd planet. Otherwise, you will blow up the Hypercube along with it, locking this achievement.
 
 ***
 
@@ -238,7 +238,7 @@ _Steal the Crystal Cone from the Uhlek._
 |**Artifact**|**Starmap**|**Planet**|**Planet Map**
 |Crystal Cone|20, 198|1st|29S x 55W|
 
-> Important: Do not save after getting the Crystal Cone if you have not done [Daring Pacifist](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-daring-pacifist) yet.
+> **Important**: Do not save after getting the Crystal Cone if you have not done [Daring Pacifist](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-daring-pacifist) yet.
 
 ***
 
@@ -513,7 +513,8 @@ _Win the game within two in-game days._
 _Land on a gas giant._
 
 * Any planet that's large and red. When trying to land, you will be warned that trying to land will crush your ship. 
-> Important: Getting this achievement **will** kill you, resulting in a game over. Save before attempting!
+
+> **Important**: Getting this achievement **will** kill you, resulting in a game over. Save before attempting!
 
 ***
 
@@ -522,7 +523,7 @@ _Land on a gas giant._
 _Destroy Earth._
 
 * Drop a Black Egg anywhere on the planet and fly away.
-> Important: The Hypercube is on Earth. If you destroy the planet before getting it, you can't get it anymore. Make sure to get the Hypercube first!
+> **Important**: The Hypercube is on Earth. If you destroy the planet before getting it, you can't get it anymore. Make sure to get the Hypercube first!
 
 ***
 
@@ -539,7 +540,7 @@ _'Settle' the conflict between the Elowan and the Thrynn by destroying either El
 |Thrynn (Thoss)|129, 33|2nd|[Rebuilding the Old Empire](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-rebuilding-the-old-empire-m)<br>[Those Bastards Lied to Me](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-those-bastards-lied-to-me-m)
 |Elowan (Elan)|148, 63|2nd|[Seekers of Knowledge](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-seekers-of-knowledge-m)
 
-> Important: Regardless of which you choose, make sure you any other achievements regarding their race first. After you blow up the planet, they will always be hostile towards you.
+> **Important**: Regardless of which you choose, make sure you any other achievements regarding their race first. After you blow up the planet, they will always be hostile towards you.
 
 ***
 
@@ -568,7 +569,7 @@ _'Destroy' the Uhlek Brain World by logging it for colonization after analyzing 
 |**Coordinates**|**Planet**|**Achievement**|
 |55, 32|2nd|[Float Like a Butterfly, Sting Like a Bee](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-float-like-a-butterfly-sting-like-a-bee-m)<br>[Envoy of Arth](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-envoy-of-arth-m)<br>
 
-> Important: Make sure you do the related achievements first. Unlike with other races, 'destroying' their planet causes them to stop appearing in the game entirely.
+> **Important**: Make sure you do the related achievements first. Unlike with other races, 'destroying' their planet causes them to stop appearing in the game entirely.
 
 ***
 
