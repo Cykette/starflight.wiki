@@ -29,7 +29,7 @@ _Befriend an Elowan group._
 
 * When hailing, use a friendly posture. If they ask "have you eaten headfruit?", reply no.
 * If you have a Thrynn on your crew, have traded with the Thrynn recently, or have been friendly with the Thrynn recently, they will not be friendly towards you.
-> **Important:** If you destroy their home planet Elan for the achievement [The Nuclear Option](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-nuclear-option), they will always be hostile towards you, so make sure you do this achievement beforehand.
+> **Important:** If you destroy their home planet Elan for the achievement [The Nuclear Option](https://github.com/Cykette/starflight/wiki/Starflight-Guide/the-nuclear-option), they will always be hostile towards you, so make sure you do this achievement beforehand.
 
 ***
 
