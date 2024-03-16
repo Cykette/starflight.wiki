@@ -554,8 +554,6 @@ _Destroy Spewia, the Spemin homeworld._
 |**Coordinates**|**Planet**|**Achievement**|
 |82, 148|1st| [Aggressive Negotiations](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-aggressive-negotiations)
 
-> Important: Make sure you do their other achievement first. After you blow up the planet, they will always be hostile towards you.
-
 ***
 
 ### ![Starflight_UBW](https://github.com/Cykette/starflight/assets/97459553/83c94dd9-9522-4f8b-a47b-c2ce9694547e)<br> Bugging the Hive Mind
