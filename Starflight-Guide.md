@@ -51,11 +51,13 @@ _Destroy an 8 ship Uhlek battlegroup without enabling your shields._
 
 * You can consistently encounter this battlegroup by using the flux at coordinates "136, 84".
 * The easiest way to win the fight is to have the following setup:
+
      * Engines: Class 4 or 5
      * Armor: Class 5
      * Shields: None
      * Weapons: Buzz Bombs
      * 100 or more Endurium+
+
 * After taking the flux, face your ship to the east and wait. Once you get the message that you're being encountered, hold the accelerate button (Up) and start spamming buzz bombs.
 * You can shoot three bombs at a time and they will trail behind you. As long as you fly in a straight line, their shots will usually miss you by a good bit.
 * Once you're just out of reach of their projectiles, stop holding accelerate. Tap accelerate a couple of times, wait, tap, wait, etc. If you get too far away from the battlegroup, the encounter will end before you're able to destroy all 8. It's a battle of attrition, which is why you need a lot of Endurium+. Endurium+ is used as ammunition, as well as fuel, and if you run out, you're dead.
@@ -70,6 +72,7 @@ _Encounter all alien civilizations in one session._
 
 * Which civilizations you've met is not stored in the game's save file, so all seven must be encountered without powering down the emulator. If you close the game, the achievement can no longer keep track of which civilizations you have and have not encountered.
 * The seven civilizations are:
+
      * Ulhek
      * Elowan
      * Thrynn
@@ -96,8 +99,6 @@ _Purchase the Black Box from the Thrynn._
 
 _Find the remains of the Institute and learn how to save the galaxy._
 
-* Use your TV and drive up to the ruins.
-
 ||||
 | :---: | :---: | :---: |
 |**Starmap**|**Planet**|**Planet Map**|
@@ -109,7 +110,7 @@ _Find the remains of the Institute and learn how to save the galaxy._
 _Reach Heaven and log it's location for a new colony._
 
 * Logging the planet also counts towards [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor).
-* Two creatures can be found here for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
+* Creatures can be found on the planet for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo)
 
 |||
 | :---: | :---: |
@@ -127,7 +128,7 @@ _Collect all three black eggs, they don't need to be in your cargo hold at the s
 
 * Even if you use the egg, it still counts towards the achievement.
 * It's one of two necessary items to finish the game.
-* Two creatures can be found on the first planet for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
+* Creatures can be found on the first planet for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
 
 ||||
 | :---: | :---: | :---: |
@@ -172,15 +173,14 @@ _Find the Dodecahedron and recover the Shimmering Ball from the Gartuzoids._
 _Find the Ring Device and Hypercube artifacts._
 
 * The artifacts can be collected in either order.
+* The 2nd and 3rd planets can be logged for [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor)
+* The 3rd planet can be blown up after being logged for [Oh, The Humanity](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-oh-the-humanity)
 
 |||||
 | :---: | :---: | :---: | :---: |
 |**Artifact**|**Starmap**|**Planet**|**Planet Map**
 |Hypercube|215, 86|3rd|12N x 104W|
 |Ring Device|215, 86|4th|90N x 0|
-
-* The 2nd and 3rd planets can be logged as viable planets for [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor)
-* The 3rd planet can be blown up after being logged for **"Oh, The Humanity"**
 
 > Important: Make sure to grab the Hypercube **before** blowing up the 3rd planet. Otherwise, you will blow up the Hypercube along with it, locking this achievement.
 
@@ -192,6 +192,8 @@ _Follow the trail of Harrison to get the Rod Device and Ellipsoid artifacts._
 
 * The artifacts can be collected in either order
 * Following the clues isn't necessary in order to collect them
+* Creatures can be found on both planets for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
+* The planet where the Ellipsoid is located can be logged for [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor).
 
 |||||
 | :---: | :---: | :---: | :---: |
@@ -206,6 +208,7 @@ _Follow the trail of Harrison to get the Rod Device and Ellipsoid artifacts._
 _Fly into Uhlek Space and recover the stolen Red Cylinder and Tesseract artifacts._
 
 * The artifacts can be collected in either order
+* Creatures can be found on both planets for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
 
 |||||
 | :---: | :---: | :---: | :---: |
@@ -235,7 +238,7 @@ _Steal the Crystal Cone from the Uhlek._
 |**Artifact**|**Starmap**|**Planet**|**Planet Map**
 |Crystal Cone|20, 198|1st|29S x 55W|
 
-> Important: Do not save after getting the Crystal Cone if you have not done **"Daring Pacifist"** yet.
+> Important: Do not save after getting the Crystal Cone if you have not done [Daring Pacifist](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-daring-pacifist) yet.
 
 ***
 
@@ -381,17 +384,17 @@ _Log at least 12 viable planets for colonization._
 ||||
 | :---: | :---: | :---: |
 |**Coordinates**|**Planet**|**Achievement**|
-|145, 107|4th|Successor to Noah|
-|215, 86|3rd|Cradle of Humanity|
-|215, 86|2nd|N/A
+|145, 107|4th|[Successor to Noah](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-successor-to-noah)|
+|215, 86|3rd|[Cradle of Humanity](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-cradle-of-humanity)|
+|215, 86|2nd|[Cradle of Humanity](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-cradle-of-humanity)|
 |55, 32|2nd|[Bugging the Hive Mind](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-bugging-the-hive-mind)|
+|165,84|6th|[What Needs to be Done](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-what-needs-to-be-done)|
+|81, 98|1st|[Chasing Ghosts](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-chasing-ghosts)|
+|129, 33|2nd|[The Nuclear Option (Thoss)](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-nuclear-option)|
+|118, 146|4th|[The Scanning Device](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-scanning-device)|
+|149, 133|4th|N/A|
 |175, 94|1st|N/A|
 |163, 119|3rd|N/A|
-|165,84|6th|What Needs to be Done|
-|81, 98|1st|Chasing Ghosts|
-|129, 33|2nd|[The Nuclear Option (Thoss)](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-nuclear-option)|
-|149, 133|4th|N/A|
-|118, 146|4th|The Scanning Device|
 
 ***
 
@@ -421,11 +424,11 @@ _Have at least 14 different alien species in your cargo hold at once._
 |||||
 | :---: | :---: | :---: | :---: |
 |**Creature**|**Coordinates**|**Planet**|**Achievement**|
-|Orbula<br>Draggin|143, 115|1st|Herald of Destruction|
-|Spinster<br>Termode|165, 84|6th|What Needs to be Done|
-|Aerodactyle<br>Biwing<br>Gigantick|18, 50<br>|5th|Galactic Explorder's Essentials|
-|Crawleye|112, 200|3rd|Galactic Explorder's Essentials|
-|Amorphlux<br>Wingwraith|180, 124<br>81, 98|2nd<br>1st|Chasing Ghosts|
+|Orbula<br>Draggin|143, 115|1st|[Herald of Destruction](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-herald-of-destruction)|
+|Spinster<br>Termode|165, 84|6th|[What Needs to be Done](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-what-needs-to-be-done)|
+|Aerodactyle<br>Biwing<br>Gigantick|18, 50<br>|5th|[Galactic Explorer's Essentials](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-galactic-explorers-essentials)|
+|Crawleye|112, 200|3rd|[Galactic Explorer's Essentials](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-galactic-explorers-essentials)|
+|Amorphlux<br>Wingwraith|180, 124<br>81, 98|2nd<br>1st|[Chasing Ghosts](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-chasing-ghosts)|
 |Octapede|55, 32|2nd|[Bugging the Hive Mind](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-bugging-the-hive-mind)|
 |Aspect|129, 33|2nd|[The Nuclear Option (Thoss)](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-nuclear-option)
 |Slugyte<br>Zeeb|125, 100|3rd|Next to Starport|
@@ -528,7 +531,7 @@ _Destroy Earth._
 _'Settle' the conflict between the Elowan and the Thrynn by destroying either Elan or Thoss._
 
 * You don't have to talk to either race, only blow up their home world. Show up, drop a Black Egg, and fly away.
-* Thoss is recommended, since it can be logged for [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor) and has a creature for T[Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
+* Thoss is recommended, since it can be logged for [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor) and has a creature for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
 
 |||||
 | :---: | :---: | :---: | :---: |
@@ -551,7 +554,7 @@ _Destroy Spewia, the Spemin homeworld._
 |**Coordinates**|**Planet**|**Achievement**|
 |82, 148|1st| [Aggressive Negotiations](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-aggressive-negotiations)
 
-> Important: make sure you do their other achievement first. After you blow up the planet, they will always be hostile towards you.
+> Important: Make sure you do their other achievement first. After you blow up the planet, they will always be hostile towards you.
 
 ***
 
