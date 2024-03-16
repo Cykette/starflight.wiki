@@ -27,10 +27,9 @@ The vast majority of the set can be done in a single playthrough but there's a s
 
 _Befriend an Elowan group._
 
-* From the starting galaxy (125, 100), the Elowan can be most easily encountered by taking the flux at coordinates "126, 87".
-* When hailing them, use a friendly posture. If they ask "have you eaten headfruit?", reply no.
+* When hailing, use a friendly posture. If they ask "have you eaten headfruit?", reply no.
 * If you have a Thrynn on your crew, have traded with the Thrynn recently, or have been friendly with the Thrynn recently, they will not be friendly towards you.
-> **Important:** If you destroy their home planet Elan for the achievement **"The Nuclear Option"**, they will always be hostile towards you, so make sure you do this achievement beforehand.
+> **Important:** If you destroy their home planet Elan for the achievement [The Nuclear Option](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-nuclear-option), they will always be hostile towards you, so make sure you do this achievement beforehand.
 
 ***
 
@@ -38,10 +37,11 @@ _Befriend an Elowan group._
 
 _Befriend a Thrynn fleet._
 
-* From the starting galaxy (125, 100), the Thrynn can be most easily encountered by taking the flux at coordinates "130, 108" and then "178, 52".
-* When hailing them, use a friendly posture. If you have an artifact on you, they will want to buy it. This will trigger the achievement and selling isn't necessary. You can buy the Black Box from them if you have 30 Endurium+ to spare.
+* When hailing, use a friendly posture. If you have an artifact on you, they will want to buy it. This will trigger the achievement and selling isn't necessary.
+* You can buy the Black Box from them if you have 30 Endurium+ to spare.
 * If you have an Elowan on your crew, or have been friendly with the Elowan recently, they will not be friendly towards you.
-> **Important:** If you destroy their home planet Thoss for the achievement **"The Nuclear Option"**, they will always be hostile towards you, so make sure you do this achievement beforehand.
+
+> **Important:** If you destroy their home planet Thoss for the achievement [The Nuclear Option](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-nuclear-option), they will always be hostile towards you, so make sure you do this achievement beforehand.
 
 ***
 
@@ -60,7 +60,7 @@ _Destroy an 8 ship Uhlek battlegroup without enabling your shields._
 * You can shoot three bombs at a time and they will trail behind you. As long as you fly in a straight line, their shots will usually miss you by a good bit.
 * Once you're just out of reach of their projectiles, stop holding accelerate. Tap accelerate a couple of times, wait, tap, wait, etc. If you get too far away from the battlegroup, the encounter will end before you're able to destroy all 8. It's a battle of attrition, which is why you need a lot of Endurium+. Endurium+ is used as ammunition, as well as fuel, and if you run out, you're dead.
 * You can scavenge the enemy ships by flying over their wreckage during the fight, which gives a good bit of titanium and a lot of Endurium+. The battlefield is infinite and loops around.
-> **Important:** If you do the achievement **"Bugging the Hive Mind"**, the Uhlek will no longer appear in the game, so make sure you do this achievement beforehand.
+> **Important:** If you do the achievement [Bugging the Hive Mind](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-bugging-the-hive-mind), the Uhlek will no longer appear in the game, so make sure you do this achievement beforehand.
 
 ***
 
@@ -68,6 +68,7 @@ _Destroy an 8 ship Uhlek battlegroup without enabling your shields._
 
 _Encounter all alien civilizations in one session._
 
+* Which civilizations you've met is not stored in the game's save file, so all seven must be encountered without powering down the emulator. If you close the game, the achievement can no longer keep track of which civilizations you have and have not encountered.
 * The seven civilizations are:
      * Ulhek
      * Elowan
@@ -76,9 +77,8 @@ _Encounter all alien civilizations in one session._
      * Spemin
      * Velox
      * Gazurtoid
-* Which civilizations you've met is not stored in the game's save file, so all seven must be encountered without powering down the emulator. If you close the game, the achievement can no longer keep track of which civilizations you have and have not encountered.
-* You should come upon them all naturally at some point if doing all of the achievements. If not, below is a star-map showing where each race can be located.
-> **Important:** If you do the achievement **"Bugging the Hive Mind"**, the Uhlek will no longer appear in the game, so make sure you encounter them at least once beforehand.
+
+> **Important:** If you do the achievement [Bugging the Hive Mind](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-bugging-the-hive-mind), the Uhlek will no longer appear in the game, so make sure you encounter them at least once beforehand.
 
 ***
 
@@ -87,26 +87,34 @@ _Encounter all alien civilizations in one session._
 _Purchase the Black Box from the Thrynn._
 
 * If you are friendly with the Thrynn, they will sell you the Black Box in exchange for 30 Endurium+.
-* The Black Box does nothing but is necessary for the achievement **"Heir to The Institute"**.
+* The Black Box does nothing but is necessary for the achievement [Heir to The Institute](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-heir-to-the-institute).
 * If you have an Elowan on your crew, or have been friendly with the Elowan recently, they will not be friendly towards you.
-> **Important:** If you destroy their home planet Thoss for the achievement **"The Nuclear Option"**, they will always be hostile towards you, so make sure you do this achievement beforehand.
+> **Important:** If you destroy their home planet Thoss for the achievement [The Nuclear Option](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-nuclear-option), they will always be hostile towards you, so make sure you do this achievement beforehand.
 
 ***
 ### ![Starflight_Inst](https://github.com/Cykette/starflight/assets/97459553/828cf1a1-bbd9-4cab-81c5-7bfaa0c7a2c6)<br> What Needs to be Done
 
 _Find the remains of the Institute and learn how to save the galaxy._
 
-* Can be found at coordinates 165, 84, first planet.
-* Land at coordinates - 75S x 66E.
-* Touch ruins with TV.
+* Use your TV and drive up to the ruins.
+
+||||
+| :---: | :---: | :---: |
+|**Starmap**|**Planet**|**Planet Map**|
+|165, 84|1st|75S x 66E|
 
 ***
 ### ![Starflight_HV](https://github.com/Cykette/starflight/assets/97459553/1638996a-89f1-4676-9c98-3d0e86b68b84)<br> Successor to Noah
 
 _Reach Heaven and log it's location for a new colony._
 
-* Can be found at coordinates 145, 107, fourth planet.
-* Logging the planet also counts towards **"Dedicated Surveyor"**.
+* Logging the planet also counts towards [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor).
+* Two creatures can be found here for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
+
+|||
+| :---: | :---: |
+|**Starmap**|**Planet**|
+|145,07|4th|
 
 ***
 ### ![Starflight_P1_v2](https://github.com/Cykette/starflight/assets/97459553/f2f62544-846c-48b2-a994-f0b35d871adb)<br> I Have Become Death
@@ -117,12 +125,14 @@ _Find a 'Black Egg' planetary bomb."_
 
 _Collect all three black eggs, they don't need to be in your cargo hold at the same time._
 
-* Coordinates for the black eggs are:
-     * 143, 115 - 28N x 4E, first planet
-     * 234, 20 - 35S x 99E, second planet
-     * 238, 189 - 52N x 16E, third planet
 * Even if you use the egg, it still counts towards the achievement.
 * It's one of two necessary items to finish the game.
+* Two creatures can be found on the first planet for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
+
+||||
+| :---: | :---: | :---: |
+|**Starmap**|**Planet**|**Planet Map**|
+143, 115<br>234, 20<br>238, 189|1st<br>2nd<br>3rd|28N x 4E<br>35S x 99E<br>52N x 16E|
 
 ***
 
@@ -130,10 +140,13 @@ _Collect all three black eggs, they don't need to be in your cargo hold at the s
 
 _Steal the Crystal Orb from the Veloxi._
 
-* Coordinates are:
-     * 132, 165 - 46N x 14E, first planet
 * The orb negates the Crystal Planet's defense systems and is one of two necessary items to finish the game.
 * You'll need answer the questions given by a Veloxi Probe, or destroy it, in order to land on the planet.
+
+|||||
+| :---: | :---: | :---: | :---: |
+|**Artifact**|**Starmap**|**Planet**|**Planet Map**|
+|Crystal Orb|132, 165|1st|46N x 14E|
 
 ***
 
@@ -142,14 +155,15 @@ _Steal the Crystal Orb from the Veloxi._
 _Find the Dodecahedron and recover the Shimmering Ball from the Gartuzoids._
 
 * The artifacts can be collected in either order.
+* The planet where the Dodecahedron is located can be logged for [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor).
 
 |||||
 | :---: | :---: | :---: | :---: |
-|**Artifact**|**Starmap**|**Planet**|**Planet Map**
+|**Artifact**|**Starmap**|**Planet**|**Planet Map**|
 |Dodecahedron|118, 146|4th|16S x 20W|
 |Shimmering Orb|68, 66|1st|12N x 32E|
 
-> Important: Do not save after getting the Dodecahedron if you have not done **"Daring Pacifist"** yet.
+> Important: Do not save after getting the Dodecahedron if you have not done [Daring Pacifist](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-daring-pacifist) yet.
 
 ***
 
@@ -165,7 +179,7 @@ _Find the Ring Device and Hypercube artifacts._
 |Hypercube|215, 86|3rd|12N x 104W|
 |Ring Device|215, 86|4th|90N x 0|
 
-* The 2nd and 3rd planets can be logged as viable planets for **"Dedicated Surveyor"**
+* The 2nd and 3rd planets can be logged as viable planets for [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor)
 * The 3rd planet can be blown up after being logged for **"Oh, The Humanity"**
 
 > Important: Make sure to grab the Hypercube **before** blowing up the 3rd planet. Otherwise, you will blow up the Hypercube along with it, locking this achievement.
@@ -370,12 +384,12 @@ _Log at least 12 viable planets for colonization._
 |145, 107|4th|Successor to Noah|
 |215, 86|3rd|Cradle of Humanity|
 |215, 86|2nd|N/A
-|55, 32|2nd|Bugging the Hive Mind|
+|55, 32|2nd|[Bugging the Hive Mind](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-bugging-the-hive-mind)|
 |175, 94|1st|N/A|
 |163, 119|3rd|N/A|
 |165,84|6th|What Needs to be Done|
 |81, 98|1st|Chasing Ghosts|
-|129, 33|2nd|The Nuclear Option (Thoss)
+|129, 33|2nd|[The Nuclear Option (Thoss)](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-nuclear-option)|
 |149, 133|4th|N/A|
 |118, 146|4th|The Scanning Device|
 
@@ -385,11 +399,36 @@ _Log at least 12 viable planets for colonization._
 
 _Have a 5 member crew where each of them has at least one level 250 skill._
 
+* Each race has specific skills that can be increased to 250.
+* All members of your crew can be the same race, as long as you have five total.
+
+|||
+| :---: | :---: |
+|**Race**|**Skill**|
+|Human|Science|
+|Veloxi|Navigation<br>Engineering|
+|Thrynn|Communication|
+|Elowan|Communication<br>Medical|
+
 ***
 
 ### ![Starflight_XZ](https://github.com/Cykette/starflight/assets/97459553/9708d133-c0ff-43cb-8476-a59181107681)<br> Traveling Xeno-Zoo
 
-_Have a 5 member crew where each of them has at least one level 250 skill._
+_Have at least 14 different alien species in your cargo hold at once._
+
+* There are a total of 20 different species in the game. Not all are listed in the chart but the ones listed can be found on each planet you have to visit if completing the achievement set.
+
+|||||
+| :---: | :---: | :---: | :---: |
+|**Creature**|**Coordinates**|**Planet**|**Achievement**|
+|Orbula<br>Draggin|143, 115|1st|Herald of Destruction|
+|Spinster<br>Termode|165, 84|6th|What Needs to be Done|
+|Aerodactyle<br>Biwing<br>Gigantick|18, 50<br>|5th|Galactic Explorder's Essentials|
+|Crawleye|112, 200|3rd|Galactic Explorder's Essentials|
+|Amorphlux<br>Wingwraith|180, 124<br>81, 98|2nd<br>1st|Chasing Ghosts|
+|Octapede|55, 32|2nd|[Bugging the Hive Mind](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-bugging-the-hive-mind)|
+|Aspect|129, 33|2nd|[The Nuclear Option (Thoss)](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-nuclear-option)
+|Slugyte<br>Zeeb|125, 100|3rd|Next to Starport|
 
 ***
 
@@ -397,11 +436,39 @@ _Have a 5 member crew where each of them has at least one level 250 skill._
 
 _In one session, have at least 400 units of valuable mined minerals at once. These are silver, gold, platinum, plutonium and rodnium._
 
+* You must mine and have it all in your cargo hold at once
+* Buying any at the Starport trading center will lock the achievement and all related materials must be sold down to zero before it will unlock.
+* Many planets have the necessary materials but here are the two best.
+
+||||
+| :---: | :---: | :---: |
+|**Coordinates**|**Planet**|**Minerals**|
+|125, 100|1st|Silver<br>Plutonium|
+|217, 88|4th|Rodnuim|
+
 ***
 
 ### ![Starflight_CL1](https://github.com/Cykette/starflight/assets/97459553/a3e5a04a-ec28-4528-9c31-1998f87943c6)<br> Heir to The Institute
 
 _Find all Artifacts except for the Flat Device and Whining Orb. They don't need to be in your possession all at once._
+
+* You can sell, trade away, or use the artifacts and they will still count
+
+|||||
+| :---: | :---: | :---: | :---: |
+|**Artifact**|**Starmap**|**Planet**|**Planet Map**|
+|Black Egg|143, 115<br>234, 20<br>238, 189|1st<br>2nd<br>3rd|28N x 4E<br>35S x 99E<br>52N x 16E|
+|Crystal Cone|20, 198|1st|29S x 55W|
+|Crystal Orb|132, 165|1st|46N x 14E|
+|Crystal Pearl|56, 144|1st|29N x 13W|
+|Dodecahedron|118, 146|4th|16S x 20W|
+|Ellipsoid|81, 98|1st|44S x 137W|
+|Hypercube|215, 86|3rd|12N x 104W|
+|Red Cylinder|112, 200|3rd|59N x 64W|
+|Ring Device|215, 86|4th|90N x 0|
+|Rod Device|180, 124|2nd|59N x 22E|
+|Shimmering Orb|68, 66|1st|12N x 32E|
+|Tessaract|18, 50|5th|15N x 44W|
 
 ***
 
@@ -409,11 +476,32 @@ _Find all Artifacts except for the Flat Device and Whining Orb. They don't need 
 
 _While keeping the Dodecahedron in your cargo hold, collect the Crystal Cone and clear the game without interfering with the Uhlek Brain World._
 
+* These artifacts **must** be collected in this order.
+* Do not save after collecting either one. Since the Crystal Cone is located in Ulhek territory, there is a good chance you will be attacked.
+* If you die, the achievement will unprime and will not prime again until the Dodecahedron is picked up.
+
+|||||
+| :---: | :---: | :---: | :---: |
+|**Artifact**|**Starmap**|**Planet**|**Planet Map**|
+|Dodecahedron|118, 146|4th|16S x 20W|
+|Crystal Cone|20, 198|1st|29S x 55W|
+
 ***
 
 ### ![Starflight_C3](https://github.com/Cykette/starflight/assets/97459553/190d3ee3-3832-4fc9-9689-f07a10c7cabb)<br> Speed Star
 
 _Win the game within two in-game days._
+
+* The game can be completed in around five minutes following this route:
+     * Hire one Android and assign it to all five crew slots
+     * Purchase 2 cargo pods
+     * Spend the rest of your money on Endurium+
+     * Take the flux at
+     * Pick up the Black Egg at: 143, 115, 1st planet, 28N x 4E
+     * Pick up the Crystal Orb at: 132, 165, 1st planet, 46N x 14E. Make sure to pick up the Endurium+ off the ground.
+     * Fly to the Crystal Planet at 192, 152 and land at 47N x 45E
+     * Drop the Black Egg and fly away.
+* It's recommended to save throughout the run. Dying and reloading does not lock out the achievement.
 
 ***
 
@@ -421,11 +509,17 @@ _Win the game within two in-game days._
 
 _Land on a gas giant._
 
+* Any planet that's large and red. When trying to land, you will be warned that trying to land will crush your ship. 
+> Important: Getting this achievement **will** kill you, resulting in a game over. Save before attempting!
+
 ***
 
 ### ![Starflight_PD1](https://github.com/Cykette/starflight/assets/97459553/d6ed67fd-fb17-4e43-8802-dfbbc1636631)<br> Oh, The Humanity
 
 _Destroy Earth._
+
+* Drop a Black Egg anywhere on the planet and fly away.
+> Important: The Hypercube is on Earth. If you destroy the planet before getting it, you can't get it anymore. Make sure to get the Hypercube first!
 
 ***
 
@@ -433,11 +527,31 @@ _Destroy Earth._
 
 _'Settle' the conflict between the Elowan and the Thrynn by destroying either Elan or Thoss._
 
+* You don't have to talk to either race, only blow up their home world. Show up, drop a Black Egg, and fly away.
+* Thoss is recommended, since it can be logged for [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor) and has a creature for T[Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
+
+|||||
+| :---: | :---: | :---: | :---: |
+|**Race**|**Coordinates**|**Planet**|**Achievement**|
+|Thrynn (Thoss)|129, 33|2nd|[Rebuilding the Old Empire](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-rebuilding-the-old-empire-m)<br>[Those Bastards Lied to Me](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-those-bastards-lied-to-me-m)
+|Elowan (Elan)|148, 63|2nd|[Seekers of Knowledge](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-seekers-of-knowledge-m)
+
+> Important: Regardless of which you choose, make sure you any other achievements regarding their race first. After you blow up the planet, they will always be hostile towards you.
+
 ***
 
 ### ![Starflight_Spewia](https://github.com/Cykette/starflight/assets/97459553/308c691e-c803-49a5-9a86-5cf2c4512003)<br> Is This a Time Paradox?
 
 _Destroy Spewia, the Spemin homeworld._
+
+* You don't have to talk to the Spemin, only blow up their home world. Show up, drop a Black Egg, and fly away.
+
+|||
+| :---: | :---: |
+|**Coordinates**|**Planet**|**Achievement**|
+|82, 148|1st| [Aggressive Negotiations](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-aggressive-negotiations)
+
+> Important: make sure you do their other achievement first. After you blow up the planet, they will always be hostile towards you.
 
 ***
 
@@ -445,14 +559,32 @@ _Destroy Spewia, the Spemin homeworld._
 
 _'Destroy' the Uhlek Brain World by logging it for colonization after analyzing it._
 
+* Show up to the planet and log it as viable.
+* Due to a programming oversight by the game's developers, logging the planet has the same results as destroying it with a Black Egg.
+
+||||
+| :---: | :---: | :---: |
+|**Coordinates**|**Planet**|**Achievement**|
+|55, 32|2nd|[Float Like a Butterfly, Sting Like a Bee](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-float-like-a-butterfly-sting-like-a-bee-m)<br>[Envoy of Arth](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-envoy-of-arth-m)<br>
+
+> Important: Make sure you do the related achievements first. Unlike with other races, 'destroying' their planet causes them to stop appearing in the game entirely.
+
 ***
 
 ### ![Starflight_C2_v2](https://github.com/Cykette/starflight/assets/97459553/d0ab5056-e305-4af2-b44a-608848f77cf3)<br> Dogfighter
 
 _Destroy an Uhlek or Gartuzoid Battlegroup of at least 3 ships._
 
+* This can be done at the same time as [Float Like a Butterfly, Sting Like a Bee](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-float-like-a-butterfly-sting-like-a-bee-m)
+
 ***
 
 ### ![Starflight_SQ8](https://github.com/Cykette/starflight/assets/97459553/45c2308f-29a0-4842-9def-bd9f22b50a90) The Truth, at Last
 
 _Discover the real identity of the Ancients._
+
+* Progression achievement while beating the game.
+
+***
+
+# You did it! You scoured the galaxy, ravaged some planets, and probably made everyone mad along the way! Go, humanity!
